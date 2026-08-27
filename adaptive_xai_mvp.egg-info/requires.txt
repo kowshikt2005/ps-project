@@ -1,0 +1,16 @@
+fastapi>=0.115
+httpx>=0.28
+joblib>=1.4
+pandas>=2.2
+plotly>=5.24
+pydantic>=2.10
+scikit-learn>=1.6
+shap>=0.47
+streamlit>=1.40
+uvicorn[standard]>=0.32
+
+[dev]
+mypy>=1.13
+pytest>=8.3
+pytest-asyncio>=0.24
+ruff>=0.8

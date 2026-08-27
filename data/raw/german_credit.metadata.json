@@ -1,0 +1,33 @@
+{
+  "source_url": "https://archive.ics.uci.edu/static/public/144/statlog+german+credit+data.zip",
+  "retrieved_at": "2026-08-27T09:52:06.617015+00:00",
+  "row_count": 1000,
+  "target_column": "risk_label",
+  "target_mapping": {
+    "1": 0,
+    "2": 1
+  },
+  "columns": [
+    "checking_status",
+    "duration_months",
+    "credit_history",
+    "purpose",
+    "credit_amount",
+    "savings_status",
+    "employment",
+    "installment_commitment",
+    "personal_status_sex",
+    "other_parties",
+    "residence_since",
+    "property_magnitude",
+    "age",
+    "other_payment_plans",
+    "housing",
+    "existing_credits",
+    "job",
+    "num_dependents",
+    "own_telephone",
+    "foreign_worker",
+    "risk_label"
+  ]
+}
